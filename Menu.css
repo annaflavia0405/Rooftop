@@ -1,0 +1,527 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+::selection {
+    background-color: #ad9966;
+    color: rgb(255, 255, 255);
+}
+
+.btn-cabecario {
+    display: inline-block;
+    width: 4.5%;
+    /* height: 30px; */
+    position: relative;
+}
+
+header {
+    text-align: center;
+    
+    height: 100px;
+}
+
+header>ul {
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 500;
+    width: 100%;
+    height: 100px;
+    position: fixed;
+    background-color: white;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+#ativo {
+    color: #ad9966;
+}
+
+
+.link-cabecario {
+    color: #000000;
+    text-decoration: none;
+}
+
+.link-cabecario:hover {
+    color: #ad9966;
+    transition: 0.3s;
+}
+
+li {
+    display: inline;
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+}
+
+.logo {
+    width: 20%;
+}
+
+.logo img {
+    width: 66.81px;
+    height: 79.38px;
+    margin-top: 10px;
+}
+
+.link-drop {
+    color: #000000;
+    text-decoration: none;
+}
+
+.link-drop:hover{
+    color: #ad9966;
+    transition: 0.3s;
+}
+
+.angle-down::after {
+    display: inline-block;
+    width: 0;
+    height: 0;
+    margin-left: .255em;
+    vertical-align: .255em;
+    content: "";
+    border-top: .3em solid;
+    border-right: .3em solid transparent;
+    border-bottom: 0;
+    border-left: .3em solid transparent;
+}
+
+#drop {
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    top: 100%;
+    z-index: -100;
+    background-color: white;
+    height: 96.19px;
+    width: 150px;
+    opacity: 0;
+    transition: 0.5s;
+    text-align: left;
+}
+
+#drop li {
+    width: 100%;
+    text-align: left;
+    height: 30px;
+    padding-left: 10px;
+    padding-top: 10px;
+    display: block;
+}
+
+.dropdown:hover #drop {
+    opacity: 1;
+    z-index: 99;
+}
+
+
+#sec01 {
+    height: 50vh;
+    background-image: url(banner-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+#texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+#texto p {
+    font-size: 72px;
+    color: white;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 10.8px;
+    margin-bottom: 0%;
+}
+
+section>div {
+    text-align: center;
+}
+
+span {
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    color: white;
+}
+
+.link-drop{
+    text-decoration: none;
+    color: #000000;
+}
+.link-drop:hover{
+    color: #ad9966;
+    transition: 0.3s;
+}
+
+#sec02 {
+    width: 1140px;
+    font-size: 15px;
+    font-family: "Roboto", sans-serif;
+    margin: 0px 15px 0px 15px;
+    align-items: center;
+    display: flex;
+    margin: auto;
+    position: relative;
+}
+
+
+
+.menu-comida {
+    margin: 0px 0px 80px;
+}
+
+#nome-comida {
+    margin: 0px 0px 10px;
+    font-size: 635px 25.5px;
+    font-style: bold;
+
+}
+
+#resumo-comida {
+    color: #777;
+}
+
+h3 {
+    margin: 0px 0px 50px;
+    padding: 0px 0px 20px;
+    font-size: 21px;
+    text-decoration: underline #cecece;
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+}
+
+.menu-lista {
+    background-color: #faf5f0;
+    padding: 120px 0px;
+    width: 635px;
+    height: 1135.5px;
+    text-align: center;
+    line-height: 25px;
+    position: relative;
+    left: 50px;
+    top: 0;
+}
+
+.btn-menu {
+    line-height: 48px;
+    padding: 0 30px;
+    background: #ad9966;
+    color: #ffffff;
+    display: inline-block;
+    position: relative;
+    letter-spacing: 2px;
+    text-decoration: none;
+    border: 1px solid #ad9966;
+    cursor: pointer;
+}
+
+.btn-menu:hover {
+    background: white;
+    color: #ad9966;
+    border: 1px solid #ad9966;
+    transition: 0.5s;
+}
+
+#daily-food {
+    width: 475px;
+    height: 516px;
+    padding: 0px 15px;
+    font-family: "Roboto", sans-serif;
+    font-size: 15px;
+}
+
+#daily-food h1 {
+    font-family: "Playfair Display", serif;
+    padding: 0px 0px 20px;
+    font-size: 48px;
+    width: 390px;
+    height: 216px;
+    letter-spacing: 5px;
+    line-height: 1.5;
+}
+
+#daily-food p {
+    color: #777;
+    margin: 0px 0px 25px;
+    width: 390px;
+    height: 150px;
+    line-height: 30px;
+}
+
+#sec03{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+#chef-photo {
+    width: 539.98px;
+    height: 778.38px;
+    position: relative;
+    top: -110px;
+}
+
+#chef-text{
+    width: 445px;
+    height: 523px;
+    margin: 50px 0 0;
+    padding: 0 0 30px;
+}
+
+#chef-text h1{
+    width: 445px;
+    height: 144px;
+    font: 48px "Playfair Display", serif;
+    margin: 0 0 20px;
+    letter-spacing: 7.2px;
+    line-height: 1.5;
+}
+
+#chef-text p{
+    width: 445px;
+    height: 210px;
+    color: #777;
+    font: 15px "Roboto", sans-serif;
+    line-height: 30px;
+    margin: 0 0 50px;
+}
+
+#sec04 {
+    margin: 0 236px;
+    padding: 120px 0;
+    position: relative;
+}
+
+#img-wheel {
+    width: 1140px;
+    height: 570px;
+    padding: 120px 15px 0px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+#img-main-course {
+    width: 1140px;
+    height: 450px;
+    position: absolute;
+    display: flex;
+}
+
+#text-main-course {
+    background-color: #ffffffd7;
+    position: relative;
+    width: 513px;
+    height: 163px;
+    padding: 33px 20px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 99;
+}
+
+#text-main-course hr {
+    size: 30px;
+}
+
+#text-main-course h3 {
+    width: 473px;
+    height: 31.5px;
+    font: 21px "Playfair Display", serif;
+    margin: 0px 0px 40px;
+    color: #000000;
+    text-decoration: underline;
+}
+
+#text-main-course span {
+    width: 473px;
+    height: 25.5px;
+    color: #777;
+    font: 15px "Roboto", sans-serif;
+
+}
+
+#arrow-main-courses {
+    width: 95%;
+    height: 30px;
+    position: absolute;
+    top: 170px;
+    left: 40px;
+    justify-content: space-between;
+    display: flex
+}
+
+.arrow-sides {
+    width: 52px;
+    height: 30px;
+    font-size: 30px;
+    opacity: 0.3;
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    display: inline;
+    gap: 300px;
+    justify-content: space-between;
+}
+
+.arrow-sides:hover {
+    transition: 0.3s;
+    opacity: 1;
+}
+
+footer {
+    width: 100%;
+    height: 587.5px;
+    padding: 120px 0;
+    background-color: #04091e;
+    display: block;
+}
+
+#sec05 {
+    position: relative;
+}
+
+footer li {
+    display: inline-block;
+    width: 100%;
+    height: 25.49px;
+}
+
+footer ul {
+    margin: 0;
+}
+
+.container-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.container-footer a{
+    text-decoration: none;
+    color: #777;
+}
+
+#sec05 h4 {
+    color: white;
+    font: 18px "Playfair Display", serif;
+    width: 160px;
+    height: 27px;
+    margin: 0 0 25px;
+}
+
+#footer-extra-info a{
+    text-decoration: none;
+    color: #ad9966;
+}
+
+#footer-li-1 {
+    font: 15px "Roboto", sans-serif;
+    text-align: left;
+}
+
+#footer-li-1 ul {
+    width: 160px;
+    height: 132px;
+    font: 15px "Roboto", sans-serif;
+}
+
+footer li:hover {
+    color: #ad9966;
+    transition: 0.3s;
+}
+
+#footer-li-2 {
+    width: 160px;
+    height: 184px;
+    font: 15px "Roboto", sans-serif;
+    text-align: left;
+}
+
+#footer-li-3 {
+    width: 380px;
+    height: 194px;
+    font: 15px "Roboto", sans-serif;
+    text-align: left;
+}
+
+#footer-li-3 p {
+    color: #777;
+}
+
+#textbox-footer {
+    background-color: #04091e;
+    width: 306.79px;
+    height: 40px;
+    padding: 0 20px;
+}
+
+#button-footer {
+    width: 43.21px;
+    height: 41.02px;
+    color: #ffffff;
+    background-color: #ad9966;
+    padding: 5px 10px;
+}
+
+.container-extra-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#footer-extra-info p {
+    color: #777;
+    font: 15px "Roboto", sans-serif;
+    width: 570px;
+    height: 25.49px;
+    margin: 0;
+    padding: 0 15px;
+}
+
+#footer-extra-info span {
+    font: 15px "Roboto", sans-serif;
+    color: #ad9966;
+    font-size: 20px;
+}
+
+#network-space {
+    width: 570px;
+    height: 32.22px;
+    margin: 0;
+    padding: 0 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: right;
+}
+
+.social-network {
+    width: 30px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.social-network:hover,
+.social-network:hover path {
+    background-color: #ad9966;
+    fill: #ffffff;
+    transition: 0.3s;
+}
